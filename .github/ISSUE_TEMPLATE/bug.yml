@@ -1,0 +1,45 @@
+name: Bug
+description: Something does not work, or it works in another way than in the Python or .NET SDK.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report a security problem here. [SECURITY.md](https://github.com/ElyzeSolutions/durabletask-rust/blob/main/SECURITY.md) has the private way.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: Say what you expected, and what you got instead. Remove keys, names and private text.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code that shows it
+      description: The smallest program that shows the problem.
+      render: rust
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Crate version
+      placeholder: durabletask-rust 0.1.2
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and Rust version
+      placeholder: Linux x86-64, rustc 1.100.0
+  - type: input
+    id: backend
+    attributes:
+      label: Backend
+      placeholder: Azure Durable Task Scheduler, emulator, or in-memory test backend
+  - type: textarea
+    id: microsoft
+    attributes:
+      label: The same in Python or .NET
+      description: If you know it, say what the Durable Task SDK of Microsoft does, and in which version.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/ElyzeSolutions/durabletask-rust/security/advisories/new
+    about: Only the maintainers can read this report.
+  - name: Durable Task SDK of Microsoft
+    url: https://github.com/microsoft/durabletask-python/issues
+    about: Problems of the Python version. This project is independent of Microsoft.
