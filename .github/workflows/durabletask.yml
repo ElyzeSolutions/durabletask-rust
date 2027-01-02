@@ -36,6 +36,10 @@ jobs:
       matrix:
         rust-version: ["1.100.0", "stable"]
         os: [ubuntu-latest, macos-latest, windows-latest]
+        # GitHub cancels a job that gets no macOS runner in 15 minutes, so the run needs only one.
+        exclude:
+          - rust-version: stable
+            os: macos-latest
     needs: lint-and-unit-tests
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90

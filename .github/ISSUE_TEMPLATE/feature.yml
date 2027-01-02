@@ -1,0 +1,21 @@
+name: Feature
+description: Something is missing.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you want to do
+      description: Describe the task, and why the crate does not help with it today.
+    validations:
+      required: true
+  - type: textarea
+    id: microsoft
+    attributes:
+      label: The same in Python or .NET
+      description: This project follows the Durable Task SDK for Python. Link its documentation or code when it has the feature.
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could look
+      render: rust
